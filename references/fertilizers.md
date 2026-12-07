@@ -1,71 +1,76 @@
-# Fertilizers Reference
+# Feeding
 
-## Fertilizer types
+## Types
 
-| Type | How it works | Duration | Best for |
-|------|-------------|----------|----------|
-| Slow-release granules | Coated granules release over time | 3-6 months | Mixed into soil at planting |
-| Liquid concentrate | Dilute and apply with watering | Immediate, repeat weekly | Regular feeding during growth |
-| Organic granules | Broken down by soil biology | 2-4 weeks | Top-dressing, gentle feeding |
-| Compost / worm castings | Slow nutrient release + biology | Ongoing | Mixed into soil or top-dressed |
-| Foliar spray | Absorbed through leaves | Immediate | Quick micronutrient fix |
+| Type | How it works | Lasts | Use |
+|------|--------------|-------|-----|
+| Slow-release granules | coated, release with warmth and water | 3–6 months | mixed in at planting |
+| Liquid feed | diluted in water | days | regular feeding in growth |
+| Organic granules, pelleted manure | broken down by soil life first | weeks | top-dressing |
+| Compost, worm castings | slow release plus biology | ongoing | mixed in or on top |
+| Wood ash | potassium, calcium, magnesium; **no nitrogen**; raises pH | weeks | fruiting crops, berries; keep it dry, wet ash loses its potassium |
+| Foliar spray | through the leaf | immediate | a quick fix for a trace deficiency |
 
-## NPK basics
+**Organic feeds act only after microbes break them down.** In cool soil (about 14°C) expect the effect 2–3 weeks after spreading. Time the application for when the nutrient is wanted, not for when it is spread.
 
-| Nutrient | What it does | Deficiency signs |
-|----------|-------------|-----------------|
-| N (nitrogen) | Leaf and stem growth | Pale/yellow lower leaves, slow growth |
-| P (phosphorus) | Root development, flowering, fruiting | Purple-tinged leaves, poor flowering |
-| K (potassium) | Overall health, disease resistance, fruit quality | Brown leaf edges, weak stems |
+## What each nutrient does, and how a shortage looks
 
-### NPK ratios by stage
+Deficiencies of mobile nutrients show on the **old lower leaves** first and climb; the growing tip stays clean.
 
-| Growth stage | N:P:K ratio | Example |
-|-------------|-------------|---------|
-| Seedling | Minimal or none | No feeding for first 2-3 weeks |
-| Vegetative growth | High N | 3-1-2 or balanced 1-1-1 |
-| Flowering / fruiting | Lower N, higher P and K | 1-2-2 or 1-3-2 |
-| Herbs (harvesting leaves) | Moderate balanced | 1-1-1, avoid over-feeding |
+| Nutrient | Does | Shortage |
+|----------|------|----------|
+| Nitrogen (N) | leaf and shoot growth | whole leaf evenly pale, from the bottom up |
+| Phosphorus (P) | roots, flowering | purplish leaves, often simply cold roots |
+| Potassium (K) | fruit, hardiness | dry brown **edge** on old leaves, middle still green |
+| Magnesium (Mg) | chlorophyll | yellow **between** veins, veins stay green |
 
-## Feeding schedule by crop stage
+Disease looks different: round spots scattered over the blade with intact edges (leaf spot), concentric rings with a yellow halo, or greasy spreading patches. Read the pattern before reaching for fertilizer or fungicide.
 
-### Seedlings (0-4 weeks after germination)
-- Weeks 0-2: no feeding (seed reserves + seed-starting mix is enough)
-- Weeks 3-4: start with 1/4 strength liquid fertilizer once a week
+Cold roots mimic hunger. Below about 14°C in the root zone tomato takes up almost no P, K or Mg, however much is in the soil.
 
-### Young plants (after pricking out, 4-8 weeks)
-- 1/2 strength liquid fertilizer once a week
-- Or slow-release granules mixed into new soil at pricking out
+## By stage
 
-### Adult plants in containers
-- **Option A:** Slow-release granules at planting → supplement with liquid every 2 weeks during fruiting
-- **Option B:** Liquid fertilizer weekly at full strength
-- Tomatoes and peppers are heavy feeders — increase to 2x/week during fruiting peak
-- Herbs need less — every 2 weeks, half strength
+| Stage | Feed |
+|-------|------|
+| Seedling, first 2–3 weeks | nothing |
+| Seedling, later | liquid at quarter strength, weekly |
+| After pricking out | half strength weekly, or slow-release in the new mix |
+| Leafy growth | balanced or nitrogen-leaning |
+| Flowering and fruiting | potassium-leaning (more K than N) |
+| Leaf herbs | light and balanced |
 
-### Late season
-- Reduce feeding 2-3 weeks before expected end of harvest
-- Stop feeding overwintering plants in early fall
+**Switch fruiting crops to a potassium-leaning feed before they flower, not after symptoms.** A month of weekly nitrogen-leaning liquid feed on tomatoes makes leaf, delays flowering and runs the plant short of potassium and magnesium.
 
-## Container-specific considerations
+Liquid feed goes on already-moist soil, at the root, in the morning. Containers weekly; plants in the ground every 10–14 days. If the planting hole had compost and no nitrogen, start 3–4 weeks after planting.
 
-| Issue | Why it matters | What to do |
-|-------|---------------|------------|
-| Nutrient leaching | Water drains through, taking nutrients | Feed more frequently but at lower concentration |
-| Salt buildup | Fertilizer salts accumulate in soil | Flush with clean water monthly (water until drainage runs clear) |
-| Limited root zone | Roots can't forage beyond container | Consistent, regular feeding is more critical than in ground |
-| pH drift | Repeated fertilizing can shift pH | Monitor if plants show deficiency despite feeding |
+Crop notes:
 
-## Organic vs mineral
+- Cucumbers and courgettes are hungry and want nitrogen: plenty of compost, feed every 1–2 weeks.
+- Beans and peas fix their own nitrogen: potassium only. Nitrogen gives vine instead of pods.
+- Garlic planted in autumn: compost only, no nitrogen, or the leaf overgrows before winter.
+- Radish and other roots: extra nitrogen gives leaf instead of root.
+- Potatoes take a lot of potassium out of the soil: give the following crop compost and wood ash.
 
-Both work in containers. Key differences:
+## Woody plants: when to stop
 
-| Factor | Organic | Mineral |
-|--------|---------|---------|
-| Speed | Slower release, gentler | Immediate availability |
-| Overfeeding risk | Lower | Higher — easy to burn roots |
-| Soil biology | Supports beneficial microbes | Neutral or mildly suppressive |
-| Cost | Often higher | Often lower |
-| Smell | Some products have odor (fish, manure) | Usually odorless |
+Fruit trees and berry bushes fed with nitrogen late in the season keep growing soft shoots that do not ripen before winter and die back. The shorter the season and the colder the winter, the earlier the cut-off.
 
-For containers, a combination often works best: slow-release organic base + liquid mineral supplement during heavy fruiting.
+- Main organic feed: compost under the canopy in autumn (1–2 buckets per bush or young tree); its nitrogen is released by spring.
+- Spring: a nitrogen feed before or at bud break if growth was weak last year.
+- **No nitrogen after midsummer**, and at least 8 weeks before first frost.
+- Wood ash stays safe later, because it carries no nitrogen: 1–2 cups per mature bush under the canopy, raked in and watered. Not on raspberries or blueberries, and with care on soil that was recently limed.
+- If a nitrogen-free potassium source is not at hand late in the season, skip the feed. An all-purpose organic substitute would release its nitrogen 2–3 weeks later, exactly when it does harm.
+- After pruning in the growing season: no feed and no extra water.
+- Measure growth before feeding a tree: 20–40 cm of new shoot a year is healthy. A tree that is growing well needs nothing.
+
+## Containers
+
+| Issue | Why | What to do |
+|-------|-----|-----------|
+| Leaching | water runs through and takes nutrients | feed more often at lower strength |
+| Salt build-up | fertilizer residue | flush with clean water monthly |
+| Small root zone | roots cannot forage | regular feeding matters more than in the ground |
+
+## Organic or mineral
+
+Both work. Organic is slower and gentler and feeds soil life; mineral is immediate and easy to overdo. In containers a slow organic base plus a liquid feed during fruiting is a sound combination.

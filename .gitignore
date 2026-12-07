@@ -1,3 +1,6 @@
+data-path.txt
+# files from older versions that kept user data here
 profile.md
 plants.md
 journal.md
+.DS_Store
