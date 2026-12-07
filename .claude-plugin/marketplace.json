@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "garden",
+  "description": "Gardening skill for Claude: dates computed from your own frost dates, for temperate gardens in Europe and North America",
+  "owner": {
+    "name": "Alexander Lihachev"
+  },
+  "plugins": [
+    {
+      "name": "garden",
+      "description": "Sowing, planting, pruning and harvest dates from your own frost dates; a garden journal and a task list with windows, kept in plain files in a folder you choose",
+      "author": {
+        "name": "Alexander Lihachev"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/avlihachev/claude-skill-garden",
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}

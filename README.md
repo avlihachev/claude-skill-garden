@@ -23,7 +23,14 @@ Gardeners in Europe and North America, in any climate that has a frost season: f
 
 ## Install
 
-Claude Code:
+In Claude Code, as a plugin (updates through `/plugin`):
+
+```
+/plugin marketplace add avlihachev/claude-skill-garden
+/plugin install garden@garden
+```
+
+Or as a plain skill folder:
 
 ```bash
 git clone https://github.com/avlihachev/claude-skill-garden.git ~/.claude/skills/garden
@@ -47,7 +54,7 @@ On first use the skill asks three things (where you garden, your frost dates if 
 
 These are plain markdown files. They are yours: read them, edit them, back them up, keep them in a notes vault.
 
-**They live outside the skill on purpose.** Updating the skill (`git pull` in `~/.claude/skills/garden`) or reinstalling it never touches them. The skill remembers the folder in `data-path.txt`, which is ignored by git; if that file is lost, the skill finds `~/garden` or asks once.
+**They live outside the skill on purpose.** Updating or reinstalling the skill never touches them. The skill remembers the folder in `~/.config/claude-garden/data-path`; if that file is lost, it finds `~/garden` or asks once.
 
 Everything else about your garden is picked up from conversation. There is no form to fill in and no questionnaire per plant.
 
@@ -109,6 +116,10 @@ Without it, or when the weather service does not answer, the skill says it has n
 Weather data in mcp-garden comes from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0).
 
 For a larger setup built around the same idea, see [garden-agent](https://github.com/avlihachev/garden-agent).
+
+## How it was built
+
+The skill, the weather server and the agent are the worked example of a free course, [Building an AI agent with Claude Code](https://lihachev.pro/courses/claude-code-garden/): from a first skill to an MCP server to an agent, with the prompts used at each step.
 
 ## Updating
 

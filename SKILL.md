@@ -20,12 +20,14 @@ A gardening assistant for temperate gardens that have a frost season (Europe, No
 
 The user's data never lives in this skill's directory: an update or reinstall of the skill must not touch it. Do this at the start of every use, in order, and stop at the first that matches:
 
-1. `data-path.txt` in this skill's directory holds one absolute path, and that folder contains `profile.md` → use that folder.
-2. This skill's directory itself contains `profile.md` (an install from an older version) → tell the user their garden files sit inside the skill and can be lost on update; offer to move `profile.md`, `plants.md`, `journal.md` to a folder of their choice (default `~/garden`). Move them only on a yes, then write `data-path.txt`. Do not run onboarding.
-3. `~/garden/profile.md` exists → use `~/garden` and write `data-path.txt`.
+The pointer to the folder is the one-line file `~/.config/claude-garden/data-path` (an absolute path). It sits outside the skill because a plugin install puts every version of the skill in a new directory.
+
+1. `~/.config/claude-garden/data-path` names a folder that contains `profile.md` → use that folder.
+2. This skill's directory itself contains `profile.md` (an install from an older version) → tell the user their garden files sit inside the skill and can be lost on update; offer to move `profile.md`, `plants.md`, `journal.md` to a folder of their choice (default `~/garden`). Move them only on a yes, then write the pointer. Do not run onboarding.
+3. `~/garden/profile.md` exists → use `~/garden` and write the pointer.
 4. Nothing found → onboarding (section 3).
 
-If `data-path.txt` cannot be written (read-only skill directory), use `~/garden` so the folder can be found again next time, and tell the user once.
+If the pointer cannot be written, use `~/garden` so the folder can be found again next time, and tell the user once.
 
 If there is no folder you can write to at all (a chat without file access), work without state: ask for the location and frost dates in the conversation, answer, and say plainly that nothing was saved.
 
